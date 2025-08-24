@@ -1,0 +1,8 @@
+# KBIDE-Platform
+
+
+
+
+## License
+
+[MIT]
